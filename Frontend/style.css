@@ -1,0 +1,99 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #1e293b;
+  color: #f1f5f9;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  background-color: #334155;
+  padding: 20px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+h1, h2, h3 {
+  text-align: center;
+  color: #f97316;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input, button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+}
+
+input[type="text"], input[type="number"] {
+  flex: 1;
+}
+
+button {
+  background-color: #f97316;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #fb923c;
+}
+
+.message {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #f97316;
+}
+
+.content {
+  margin-top: 10px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid gray;
+  padding-bottom: 10px;
+}
+
+.today {
+  margin-top: 10px;
+  border-bottom: 1px solid gray;
+  padding-bottom: 10px;
+}
+
+.today .title {
+  font-weight: bold;
+  color: #f97316;
+}
+
+.forecast-list {
+  margin-top: 10px;
+}
+
+.forecast-day-item {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #475569;
+  padding: 8px 0;
+}
+
+.forecast-day-name {
+  width: 100px;
+  font-weight: bold;
+}
+
+.icon {
+  font-size: 20px;
+}

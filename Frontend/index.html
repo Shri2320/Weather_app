@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Forecast App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Dynamic Weather Forecast</h1>
+
+    <div class="input-section">
+      <input type="text" id="city-input" placeholder="Enter city name (e.g., London)">
+      <input type="number" id="days-input" placeholder="Days (1-10)" min="1" max="10" value="3">
+      <button id="fetch-button">Get Forecast</button>
+    </div>
+
+    <div id="message-area" class="message"></div>
+
+    <div id="content-area" class="content" style="display:none;">
+      <div class="header">
+        <div>
+          <h2 id="location-text"></h2>
+          <p id="current-day"></p>
+        </div>
+        <div class="summary">
+          <div id="weather-icon"></div>
+          <p id="condition-value"></p>
+        </div>
+      </div>
+
+      <div class="today">
+        <p class="title">Today's High/Low</p>
+        <p id="current-temp"></p>
+        <p>Region: <span id="region-value"></span></p>
+        <p>Country: <span id="country-value"></span></p>
+      </div>
+
+      <h3>Forecast Days</h3>
+      <div id="forecast-list" class="forecast-list"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
